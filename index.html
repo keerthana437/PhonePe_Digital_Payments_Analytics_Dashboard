@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhonePe Transaction Intelligence</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<nav id="nav" aria-label="Pages"><div class="logo"><div class="slot">ADD<br>LOGO</div><b>Payments<br>Intelligence</b></div></nav>
+<div class="main">
+<div class="top"><div><h1 id="pt"></h1><p id="ps"></p></div></div>
+<div class="fb" id="fb">
+<label>From<input type="date" id="f1" min="2024-01-01" max="2024-12-31" value="2024-01-01"></label>
+<label>To<input type="date" id="f2" min="2024-01-01" max="2024-12-31" value="2024-12-31"></label>
+<label>Service<select id="fs"></select></label>
+<label>Service type<select id="ft"></select></label>
+<label>Payment status<select id="fo"></select></label>
+<label>Age group<select id="fa"></select></label>
+<button id="fr">Reset</button></div>
+<div id="out" aria-live="polite"></div>
+<p class="note">Academic analytics project built from the supplied dataset (300,000 transactions, 107,658 users, 2024). Not an official PhonePe report. The logo slot is reserved for the official asset.</p>
+</div></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
